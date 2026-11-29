@@ -146,6 +146,7 @@ Bilibili UP主 **特厨隋坡** 的探店视频汇总，自动采集并整理餐
 | [特厨探店\|探店这么多年，没想到还是会震惊！](https://www.bilibili.com/video/BV1LxW863EaB) | 是 | 辣然餐馆 | 赣州 |  | （摘述待处理） |
 | [一集吃爽！在重庆的肥肠鸡加串串香到底有啥不一样？！！](https://www.bilibili.com/video/BV1EB7G62EGE) | 是 |  | 重庆 |  |  |
 | [特厨探店\|长沙人气吃虾店？！口味竟然做成这样？！](https://www.bilibili.com/video/BV1Ncxb6xExU) | 是 | 聚味瞿记 | 长沙 |  | （摘述待处理） |
+| [隋坡探店\|好吃的湘菜是啥样？](https://www.bilibili.com/video/BV1VH18zzEJ9) | 是 | 冇味餐厅 | 长沙 |  | （摘述待处理） |
 | [特厨探店\|烤肉之都最火的两家烧烤，一个视频带你吃透！](https://www.bilibili.com/video/BV1fvSzBvEot) | 是 |  | 齐齐哈尔 |  |  |
 <!-- REVIEWS_TABLE_END -->
 
