@@ -795,7 +795,7 @@
   "BV1dehw61EwH": {
     "is_food_review": true,
     "restaurant_name": "薛顺斋",
-    "city": null,
+    "city": "北京",
     "rating": "好评",
     "quote": "我们也吃过特别便宜的\n但是真的没有这的品质好",
     "source_quote": "我们也吃过特别便宜的\n但是真的没有这的品质好",
@@ -911,7 +911,7 @@
   "BV1TwTL6kEjk": {
     "is_food_review": true,
     "restaurant_name": "飞龙唐小馆",
-    "city": null,
+    "city": "重庆",
     "rating": "中评",
     "quote": "我们做个总结\n就是我们510人啊\n2000块钱的\n为什么我要说这510人呢\n我不知道啊\n你自己说的这个价位算是很商务了\n但是很多商务需要注意的小细节没做好\n有菜没做好的\n但是没有菜很难吃\n这都还行都还行都还行",
     "source_quote": "我们做个总结\n就是我们510人啊\n2000块钱的\n为什么我要说这510人呢\n我不知道啊\n你自己说的这个价位算是很商务了\n但是很多商务需要注意的小细节没做好\n有菜没做好的\n但是没有菜很难吃\n这都还行都还行都还行",
@@ -1044,7 +1044,7 @@
   "BV17pREBQEDS": {
     "is_food_review": true,
     "restaurant_name": "四子王焖把炖",
-    "city": null,
+    "city": "乌兰察布",
     "rating": "好评",
     "quote": "我们做个总结\n就是我们吃的五百四十四六人应该都够吃\n就是为了给你们多尝尝\n肉的品质非常不错啊\n做法也不错\n把肉的品质也体现出来了\n今天真算是吃饱吃爽了",
     "source_quote": "我们做个总结\n就是我们吃的五百四十四六人应该都够吃\n就是为了给你们多尝尝\n肉的品质非常不错啊\n做法也不错\n把肉的品质也体现出来了\n今天真算是吃饱吃爽了",
@@ -1277,7 +1277,7 @@
   "BV19UXxBFEj7": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": null,
+    "city": "周口",
     "rating": "好评",
     "quote": null,
     "source_quote": null,
