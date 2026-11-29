@@ -193,5 +193,29 @@
     "city": "长沙",
     "note": "2026-11-29 浏览器公开预览 https://www.bilibili.com/video/BV1VH18zzEJ9/ ，原作者标签“冇味餐厅”，开场消费数字399，00:09 店内奖牌可见长沙餐饮名店。高德长沙同品牌多分店 https://www.amap.com/place/B0H1M91EAG 、https://www.amap.com/place/B0FFJLZLRZ ，具体分店未核实。未核实全片评价。",
     "confirmed_on": "2026-11-29"
+  },
+  "BV1dehw61EwH": {
+    "is_food_review": true,
+    "city": "北京",
+    "note": "B站原视频 https://www.bilibili.com/video/BV1dehw61EwH/ ：公开开场实际烧录字幕“薛顺斋 360”，作者北京合集（13/13），具体地址未核实。",
+    "confirmed_on": "2026-11-29"
+  },
+  "BV1TwTL6kEjk": {
+    "is_food_review": true,
+    "city": "重庆",
+    "note": "B站原视频 https://www.bilibili.com/video/BV1TwTL6kEjk/ ：公开开场门头“飞龙唐小馆 电梯上三楼”，原标题同名，匹配作者同内容重庆标签 https://m.acfun.cn/v/?ac=48661090 及重庆日报2025黑珍珠名单 https://epaper.cqrb.cn/cqrb/2025-01/13/005/cqrb20250113005.pdf 。具体分店未核实。",
+    "confirmed_on": "2026-11-29"
+  },
+  "BV17pREBQEDS": {
+    "is_food_review": true,
+    "city": "乌兰察布",
+    "note": "B站原视频 https://www.bilibili.com/video/BV17pREBQEDS/ ：公开开场烧录字幕“四子王焖把炖 内蒙”，原作者匹配抖音视频附店铺POI“四子王旗焖把炖店” https://www.douyin.com/video/7634381234172415275 ，内蒙古工商联2026榜单明确同名店归乌兰察布市 https://m.sohu.com/a/1045922576_122014422 。具体地址未核实。",
+    "confirmed_on": "2026-11-29"
+  },
+  "BV19UXxBFEj7": {
+    "is_food_review": true,
+    "city": "周口",
+    "note": "B站原视频 https://www.bilibili.com/video/BV19UXxBFEj7/ ：原作者标签鹿邑，公开片头为帮扶小店背景，河南政务服务门户 https://www.hnzwfw.gov.cn/portal/department/001003032003029?creditCode=114117257374417000&region=411628000000 确认河南周口市鹿邑县。店名未披露，不猜测。",
+    "confirmed_on": "2026-11-29"
   }
 }
