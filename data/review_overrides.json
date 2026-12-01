@@ -217,5 +217,12 @@
     "city": "周口",
     "note": "B站原视频 https://www.bilibili.com/video/BV19UXxBFEj7/ ：原作者标签鹿邑，公开片头为帮扶小店背景，河南政务服务门户 https://www.hnzwfw.gov.cn/portal/department/001003032003029?creditCode=114117257374417000&region=411628000000 确认河南周口市鹿邑县。店名未披露，不猜测。",
     "confirmed_on": "2026-11-29"
+  },
+  "BV1S9H26MEAT": {
+    "is_food_review": true,
+    "restaurant_name": "荫营矿铜火锅",
+    "city": "阳泉",
+    "note": "B站原视频 https://www.bilibili.com/video/BV1S9H26MEAT/ 开场烧录标题“荫营矿铜火锅 山西”，纠正音银矿误识别；山西省公开重点行业清洁生产审核名单 https://sthjj.changzhi.gov.cn/hjgl/wrfz/qjsc/202210/P020221027601452427545.pdf （序号252）明确阳泉荫营煤矿位于阳泉市，视频评论亦相符。保留作者的地点式称呼，具体商家招牌及地址未核实。",
+    "confirmed_on": "2026-12-01"
   }
 }
