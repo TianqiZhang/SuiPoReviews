@@ -224,5 +224,18 @@
     "city": "阳泉",
     "note": "B站原视频 https://www.bilibili.com/video/BV1S9H26MEAT/ 开场烧录标题“荫营矿铜火锅 山西”，纠正音银矿误识别；山西省公开重点行业清洁生产审核名单 https://sthjj.changzhi.gov.cn/hjgl/wrfz/qjsc/202210/P020221027601452427545.pdf （序号252）明确阳泉荫营煤矿位于阳泉市，视频评论亦相符。保留作者的地点式称呼，具体商家招牌及地址未核实。",
     "confirmed_on": "2026-12-01"
+  },
+  "BV114EezqEm2": {
+    "is_food_review": true,
+    "city": "北京",
+    "note": "原视频 https://www.bilibili.com/video/BV114EezqEm2/ 公开开场为国宴体验场景，作者归入北京合集（2/13）；具体场所及可否对外用餐未核实，不填写店名。",
+    "confirmed_on": "2026-12-02"
+  },
+  "BV1JBeS6FEEH": {
+    "is_food_review": true,
+    "restaurant_name": "品味河鲜",
+    "city": "广州",
+    "note": "原视频 https://www.bilibili.com/video/BV1JBeS6FEEH/ 公开片头为广州探店及河海鲜选材；同视频转载标题标注品味河鲜 https://bbs.hupu.com/642529988.html 和 https://www.youtube.com/watch?v=f4LIEX3VM_Y ，OpenRice 同名番禺餐厅 https://www.openrice.com/zh/guangzhou/r-%E5%93%81%E5%91%B3%E6%B2%B3%E9%AE%AE-%E7%95%AA%E7%A6%BA%E5%8D%80-%E7%B2%B5%E8%8F%9C-%E5%BB%A3%E6%9D%B1-r8025905 。多来源匹配，尚未直接看到视频店招；具体分店地址待核实。",
+    "confirmed_on": "2026-12-02"
   }
 }
