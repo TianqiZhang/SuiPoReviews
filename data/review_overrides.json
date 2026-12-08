@@ -244,5 +244,10 @@
     "city": "天津",
     "note": "2026-12-04 浏览器公开预览 https://www.bilibili.com/video/BV1bf1vzUEZf/ ：开头画面烧录字幕“老五饭店 218”，原作者标题及标签天津，页面标签 OldFive；同名店具体地址未核实，未核实全片评价。",
     "confirmed_on": "2026-12-04"
+  },
+  "BV1xCeDzREF4": {
+    "is_food_review": false,
+    "note": "原视频 https://www.bilibili.com/video/BV1xCeDzREF4/ 开头为烟台海肠季厨艺赛事评委体验，作者标签“味达美烟台海肠季”；仓库原字幕 00:01–00:22 明确为烟台文旅邀请担任大赛评委、品尝20道参赛菜，01:14起为海肠宴，非独立餐厅探店。“烟台海肠记”系活动名称的同音识别，不是店名。保留原视频、字幕和历史评价记录于 Git 历史。",
+    "confirmed_on": "2026-12-08"
   }
 }
