@@ -336,14 +336,7 @@
     "is_food_review": false
   },
   "BV1xCeDzREF4": {
-    "is_food_review": true,
-    "restaurant_name": "烟台海肠记",
-    "city": "烟台",
-    "rating": "好评",
-    "quote": "海肠确实不错啊\n听说这个菜只放了海肠鲜\n啧哦这个鲜味还是真的跟其他的鲜味不一样\n非常有厚度\n不是停留在表面",
-    "source_quote": "海肠确实不错啊\n听说这个菜只放了海肠鲜\n啧哦这个鲜味还是真的跟其他的鲜味不一样\n非常有厚度\n不是停留在表面",
-    "review_summary": "海肠菜品整体受到好评，鲜味独特、有厚度，不是浮在表面的鲜。",
-    "summary_status": "complete"
+    "is_food_review": false
   },
   "BV1FyYSzGEtg": {
     "is_food_review": true,
