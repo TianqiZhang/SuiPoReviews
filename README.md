@@ -140,6 +140,7 @@ Bilibili UP主 **特厨隋坡** 的探店视频汇总，自动采集并整理餐
 | [特厨体验 \|清华和北大谁的饭更好吃？](https://www.bilibili.com/video/BV1xANUzVE4T) | 是 |  | 北京 |  |  |
 | [特厨探店\|厨艺的影响到底有多大？横评南宁最火的两家生料](https://www.bilibili.com/video/BV1VxUuBTETo) | 是 |  | 南宁 |  |  |
 | [特厨探店\|南昌居民区本地人吃的餐厅是啥样的？！](https://www.bilibili.com/video/BV1ERWq6eEG7) | 是 | 洁惠餐馆 | 南昌 |  | （摘述待处理） |
+| [特厨探店\|这是天津第一饼？？](https://www.bilibili.com/video/BV1bf1vzUEZf) | 是 | 老五饭店 | 天津 |  | （摘述待处理） |
 | [特厨探店\|常德的绝活店到底有多绝？！](https://www.bilibili.com/video/BV1vbF6zREWD) | 是 |  | 常德 |  |  |
 | [特厨探店\|一碗十块吃出河南人的浪漫？](https://www.bilibili.com/video/BV1ZyyQzgE6S) | 是 | 明辉传统饸饹面 | 平顶山 |  | （摘述待处理） |
 | [特厨探店｜广州到底把做饭研究的多明白？](https://www.bilibili.com/video/BV1JBeS6FEEH) | 是 | 品味河鲜 | 广州 |  |  |
