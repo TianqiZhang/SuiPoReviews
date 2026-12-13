@@ -17073,5 +17073,25 @@
     ],
     "subtitle_status": {},
     "acquisition_status": "incomplete"
+  },
+  "BV1gpCfzyEzN": {
+    "bvid": "BV1gpCfzyEzN",
+    "subtitle_records": [],
+    "subs_done": false,
+    "title": "特厨探店|标准，好吃，好看的天津菜！",
+    "desc": "",
+    "pubdate": 1797046200,
+    "aid": null,
+    "stat": {},
+    "pages": [
+      {
+        "cid": null,
+        "page": 1,
+        "part": "特厨探店|标准，好吃，好看的天津菜！",
+        "duration": 271
+      }
+    ],
+    "subtitle_status": {},
+    "acquisition_status": "incomplete"
   }
 }
