@@ -215,8 +215,9 @@
   "BV19UXxBFEj7": {
     "is_food_review": true,
     "city": "周口",
-    "note": "B站原视频 https://www.bilibili.com/video/BV19UXxBFEj7/ ：原作者标签鹿邑，公开片头为帮扶小店背景，河南政务服务门户 https://www.hnzwfw.gov.cn/portal/department/001003032003029?creditCode=114117257374417000&region=411628000000 确认河南周口市鹿邑县。店名未披露，不猜测。",
-    "confirmed_on": "2026-11-29"
+    "note": "B站原视频 https://www.bilibili.com/video/BV19UXxBFEj7/ ：原作者标签鹿邑，公开片头为帮扶小店背景，河南政务服务门户 https://www.hnzwfw.gov.cn/portal/department/001003032003029?creditCode=114117257374417000&region=411628000000 确认河南周口市鹿邑县。2026-12-15 复核：B站约 00:14 烧录字幕确认河南，00:18–00:19 进店，未见可读店招；约 00:14 的弹幕英译 Lao San Home-style Dishes 仅作线索。相同帮扶首期、相同河南鹿邑的发布版本 https://www.youtube.com/watch?v=azPaCx0S0Hs 标题明确写“老三家常菜”。街道门牌未核实。",
+    "confirmed_on": "2026-12-15",
+    "restaurant_name": "老三家常菜"
   },
   "BV1S9H26MEAT": {
     "is_food_review": true,
