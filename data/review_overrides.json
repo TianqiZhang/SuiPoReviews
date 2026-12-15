@@ -249,5 +249,12 @@
     "is_food_review": false,
     "note": "原视频 https://www.bilibili.com/video/BV1xCeDzREF4/ 开头为烟台海肠季厨艺赛事评委体验，作者标签“味达美烟台海肠季”；仓库原字幕 00:01–00:22 明确为烟台文旅邀请担任大赛评委、品尝20道参赛菜，01:14起为海肠宴，非独立餐厅探店。“烟台海肠记”系活动名称的同音识别，不是店名。保留原视频、字幕和历史评价记录于 Git 历史。",
     "confirmed_on": "2026-12-08"
+  },
+  "BV1W9bk6MEqV": {
+    "is_food_review": true,
+    "restaurant_name": "臻记烧菜馆",
+    "city": "南昌",
+    "note": "B站原视频 BV1W9bk6MEqV 开场试看片段的烧录字幕写作「臻记烧菜馆」；投稿标题、南昌标签及问政江西（https://wenz.jxnews.com.cn/ms/viewpage/202306/view_326848.html）佐证江西南昌。仅核实店名和城市。",
+    "confirmed_on": "2026-12-12"
   }
 }
