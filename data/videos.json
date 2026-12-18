@@ -17093,5 +17093,25 @@
     ],
     "subtitle_status": {},
     "acquisition_status": "incomplete"
+  },
+  "BV1XGmmzxEFX": {
+    "bvid": "BV1XGmmzxEFX",
+    "subtitle_records": [],
+    "subs_done": false,
+    "title": "特厨探店|吃着特别踏实的饭是啥样？！",
+    "desc": "",
+    "pubdate": 1797478200,
+    "aid": null,
+    "stat": {},
+    "pages": [
+      {
+        "cid": null,
+        "page": 1,
+        "part": "特厨探店|吃着特别踏实的饭是啥样？！",
+        "duration": 197
+      }
+    ],
+    "subtitle_status": {},
+    "acquisition_status": "incomplete"
   }
 }
