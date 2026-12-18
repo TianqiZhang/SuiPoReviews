@@ -144,6 +144,7 @@ Bilibili UP主 **特厨隋坡** 的探店视频汇总，自动采集并整理餐
 | [特厨探店\|常德的绝活店到底有多绝？！](https://www.bilibili.com/video/BV1vbF6zREWD) | 是 |  | 常德 |  |  |
 | [特厨探店\|一碗十块吃出河南人的浪漫？](https://www.bilibili.com/video/BV1ZyyQzgE6S) | 是 | 明辉传统饸饹面 | 平顶山 |  | （摘述待处理） |
 | [特厨探店｜广州到底把做饭研究的多明白？](https://www.bilibili.com/video/BV1JBeS6FEEH) | 是 | 品味河鲜 | 广州 |  |  |
+| [特厨探店\|吃着特别踏实的饭是啥样？！](https://www.bilibili.com/video/BV1XGmmzxEFX) | 是 | 老来顺 | 廊坊 |  | （摘述待处理） |
 | [特厨探店\|探店这么多年，没想到还是会震惊！](https://www.bilibili.com/video/BV1LxW863EaB) | 是 | 辣然餐馆 | 赣州 |  | （摘述待处理） |
 | [一集吃爽！在重庆的肥肠鸡加串串香到底有啥不一样？！！](https://www.bilibili.com/video/BV1EB7G62EGE) | 是 |  | 重庆 |  |  |
 | [特厨探店\|长沙人气吃虾店？！口味竟然做成这样？！](https://www.bilibili.com/video/BV1Ncxb6xExU) | 是 | 聚味瞿记 | 长沙 |  | （摘述待处理） |
