@@ -144,12 +144,14 @@ def make_summary(bvid, record, tracks):
     }
 
 
-def parse_args(argv=None, description=None):
+def parse_args(argv=None, description=None, analysis=False):
     parser = argparse.ArgumentParser(description=description or __doc__)
     parser.add_argument("--data-dir", type=Path, default=DATA_DIR)
     parser.add_argument("--bvid", action="append", help="Process only this BVID (repeatable)")
     parser.add_argument("--limit", type=int, help="Maximum uncached records to attempt")
     parser.add_argument("--force", action="store_true", help="Ignore successful cache entries")
+    if analysis:
+        parser.add_argument("--pending-only", action="store_true", help="Skip finished reviews even after model or prompt changes")
     args = parser.parse_args(argv)
     if args.limit is not None and args.limit < 0:
         parser.error("--limit must be nonnegative")

@@ -128,11 +128,18 @@ class AcquisitionTests(unittest.TestCase):
         self.assertEqual(self.acquire(entry(subtitles=False))[0], "incomplete")
         self.assertEqual(self.index[BV]["subtitle_records"], tracks)
 
+    def test_invalid_preferred_track_falls_back_to_ai_chinese(self):
+        info = entry()
+        info["subtitles"]["zh-Hans"][0]["data"] = ""
+        self.assertEqual(self.acquire(info)[0], "complete")
+        self.assertEqual(self.index[BV]["subtitle_records"][0]["lan"], "ai-zh")
+
     def test_empty_or_missing_tracks_not_complete(self):
         for info, expected in [(entry(subtitles=False), "subtitle_unavailable"),
                                (entry(), "subtitle_empty_or_invalid")]:
             if expected.endswith("invalid"):
                 info["subtitles"]["zh-Hans"][0]["data"] = ""
+                info["subtitles"]["ai-zh"][0]["data"] = ""
             with self.subTest(expected=expected):
                 self.index = {}
                 status, _ = self.acquire(info)

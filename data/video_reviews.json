@@ -98,16 +98,70 @@
   "BV1fvSzBvEot": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": "齐齐哈尔",
+    "city": null,
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "齐齐哈尔",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "牛肉新鲜，肥肉脆香多汁，烤透仍有汁水；炒香的辣椒蘸料香，土豆茄子配肉和米饭也好吃。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": null
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "齐齐哈尔",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "肉新鲜软烂又有嚼劲，烤得焦香，肥肉出油很香；蒜蓉香菜辣椒湿料解腻增香，两家各有特色。",
+        "summary_status": "complete",
+        "start_seconds": 131,
+        "spoons": null
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1VxUuBTETo": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": "南宁",
+    "city": null,
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "南宁",
+        "rating": "差评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "五柳炸弹甜而无咸香，猪杂难嚼且有腥味，炒时水多挂不上汁，味道寡淡不香。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": null
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "南宁",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "旺火爆炒锅气足，蒜香辣味入料，猪肝脆嫩，食材新鲜；百叶等仍有些难嚼，但整体比第一家好。",
+        "summary_status": "complete",
+        "start_seconds": 103,
+        "spoons": null
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1C4yKBNEjF": {
     "is_food_review": false,
@@ -551,9 +605,36 @@
   "BV1xANUzVE4T": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": "北京",
+    "city": null,
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": "清华大学食堂",
+        "city": "北京",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "两校红烧肉这一轮打平，整体都得到肯定。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": null
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": "北京大学食堂",
+        "city": "北京",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "两校红烧肉这一轮打平，整体都得到肯定。",
+        "summary_status": "complete",
+        "start_seconds": 41,
+        "spoons": null
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1FyMbzsEmA": {
     "is_food_review": true,
@@ -757,7 +838,34 @@
     "restaurant_name": "品味河鲜",
     "city": "广州",
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": "品味河鲜",
+        "city": "广州",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "蒜蓉蒸蟹鲜香肉多，蟹膏浓；河蚌越嚼越香但偏厚难嚼。蒜子焖鱼鲜甜紧实，烧肉香韧，虾脆弹香甜。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": 2
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": "吴财记",
+        "city": "广州",
+        "rating": "中评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "云吞有颗粒感且脆，面条脆利落久放不涨；汤味普通，牛腩扎实但筋纤维难嚼。",
+        "summary_status": "complete",
+        "start_seconds": 247,
+        "spoons": 1
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1mheg6hE6j": {
     "is_food_review": false
@@ -914,9 +1022,36 @@
   "BV1EB7G62EGE": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": "重庆",
+    "city": null,
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": "小鹏肥肠鸡",
+        "city": "重庆",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "肥肠鸡麻辣入味，鸡肉软烂咸香，肥肠有嚼劲越嚼越香；咸蛋黄南瓜出水冲淡香味，表现一般。泡面为自带。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": null
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "重庆",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "锅底浓香厚重、麻辣鲜香，串串风味稳定；紫苏牛肉过瘾，卤过的牛筋煮后软糯入味。",
+        "summary_status": "complete",
+        "start_seconds": 124,
+        "spoons": null
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1Bbjp6zEcd": {
     "is_food_review": true,
@@ -1230,9 +1365,36 @@
   "BV1vbF6zREWD": {
     "is_food_review": true,
     "restaurant_name": null,
-    "city": "常德",
+    "city": null,
     "rating": null,
-    "quote": null
+    "quote": null,
+    "reviews": [
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "常德",
+        "rating": "中评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "炸辣椒糊咸香辣带发酵酸味，配鲜嫩鱼肉和米饭很下饭；这一道有特色，其他菜表现一般。",
+        "summary_status": "complete",
+        "start_seconds": 0,
+        "spoons": null
+      },
+      {
+        "is_food_review": true,
+        "restaurant_name": null,
+        "city": "常德",
+        "rating": "好评",
+        "quote": null,
+        "source_quote": null,
+        "review_summary": "牛肉有辣椒和酱香，盐菜吸足汤汁很下饭，筋肉口感丰富，清香脆口的菜与牛肉搭配好，越煮越香。",
+        "summary_status": "complete",
+        "start_seconds": 133,
+        "spoons": null
+      }
+    ],
+    "analysis_source": "codex"
   },
   "BV1LuFTz8EPb": {
     "is_food_review": true,
@@ -1281,21 +1443,27 @@
     "is_food_review": true,
     "restaurant_name": "明辉传统饸饹面",
     "city": "平顶山",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "十块一碗的饸饹面实惠，羊肉切得薄却有嚼劲，热汤鲜香，羊油辣椒香气足。拌羊肉切得厚实，刚炸的油馍也软蓬好吃。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1ERWq6eEG7": {
     "is_food_review": true,
     "restaurant_name": "洁惠餐馆",
     "city": "南昌",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "鳝鱼软烂咸香，炒猪嘴绵软酱香足，水煮肉片和炸鱼都下饭，肝腰炒得嫩脆无腥味。米饭一般，但菜品出色。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1LxW863EaB": {
     "is_food_review": true,
@@ -1311,50 +1479,65 @@
     "is_food_review": true,
     "restaurant_name": "聚味瞿记",
     "city": "长沙",
-    "rating": null,
+    "rating": "差评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "辣椒炒肉锅气不足，龙虾味道平淡，经典虾尾调味杂乱不融合，油味也怪。蒜香罗氏虾新鲜脆弹，但整体出品不理想。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1VH18zzEJ9": {
     "is_food_review": true,
     "restaurant_name": "冇味餐厅",
     "city": "长沙",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "辣白菜牛肉香辣有嚼劲，糯米黄金蛋层次丰富，毛肚鲜脆，桂鱼汤浓鲜。猪脚底味不足略有异味，木姜子油偏浓，整体仍有特色。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1bf1vzUEZf": {
     "is_food_review": true,
     "restaurant_name": "老五饭店",
     "city": "天津",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "大肠香弹无异味，大头菜酥脆，牛肉饼皮酥肉香、层次均匀且不腻。熏鸡香但味道偏表面，整体几道菜都做得不错。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1gpCfzyEzN": {
     "is_food_review": true,
     "restaurant_name": "惠宾餐厅",
     "city": "天津",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "天津菜做得规矩，腰花酸香嫩滑，虾仁鲜脆无碱味，冬瓜软香又有口感，黄焖两样调味精准。大肠软烂入味，只略欠盐。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   },
   "BV1XGmmzxEFX": {
     "is_food_review": true,
     "restaurant_name": "老来顺",
     "city": "廊坊",
-    "rating": null,
+    "rating": "好评",
     "quote": null,
     "source_quote": null,
-    "review_summary": null,
-    "summary_status": "pending"
+    "review_summary": "羊肉丸实在，筋头巴脑炖得软糯，牛肉汤泡饼香浓，白菜粉丝汤调味简单却鲜香。食材新鲜，热乎实在，吃着舒服。",
+    "summary_status": "complete",
+    "start_seconds": 0,
+    "spoons": null,
+    "analysis_source": "codex"
   }
 }

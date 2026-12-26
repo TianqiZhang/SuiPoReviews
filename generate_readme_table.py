@@ -32,15 +32,26 @@ def sanitize_cell(text):
 RATING_ORDER = {"好评": 0, "中评": 1, "差评": 2}
 
 
+def iter_visits(reviews):
+    for bvid, video in reviews.items():
+        visits = video.get("reviews") or [video]
+        for number, visit in enumerate(visits, 1):
+            yield bvid, visit, number if len(visits) > 1 else None
+
+
 def build_rows(reviews: dict, summary: dict, include_all: bool):
     rows = []
-    for bvid, review in reviews.items():
+    for bvid, review, number in iter_visits(reviews):
         is_food = bool(review.get("is_food_review"))
         if not include_all and not is_food:
             continue
         meta = summary.get(bvid, {})
         title = meta.get("title") or bvid
         url = f"https://www.bilibili.com/video/{bvid}"
+        if number:
+            title += f" · 第{number}家"
+        if review.get("start_seconds"):
+            url += f"?t={review['start_seconds']}"
         rows.append(
             {
                 "bvid": bvid,
@@ -50,6 +61,7 @@ def build_rows(reviews: dict, summary: dict, include_all: bool):
                 "restaurant_name": review.get("restaurant_name"),
                 "city": review.get("city"),
                 "rating": review.get("rating"),
+                "spoons": review.get("spoons"),
                 "quote": ("（摘述待处理）" if review.get("summary_status") == "pending" else
                           review.get("review_summary", review.get("quote"))),
                 "pubdate": int(meta.get("pubdate") or 0),
@@ -78,7 +90,7 @@ def render_table(rows):
                 is_food=sanitize_cell(r["is_food_review"]),
                 restaurant=sanitize_cell(r["restaurant_name"]),
                 city=sanitize_cell(r["city"]),
-                rating=sanitize_cell(r["rating"]),
+                rating=sanitize_cell(r["rating"]) + (" " + "🥄" * r["spoons"] if r.get("spoons") else ""),
                 quote=sanitize_cell(r["quote"]),
             )
         )

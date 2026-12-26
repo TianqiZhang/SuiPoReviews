@@ -5,7 +5,24 @@
 保留原有小脚本流程：`bili.py` → `summarize_videos.py` → `analyze_reviews.py` → README / 地图。
 采集改用 yt-dlp，不再自行维护 B 站签名和备用接口。仅获取元数据和中文字幕，不下载视频/音频，也不自动转写。
 
-这次改造不重建数据库、不引入任务服务、不改变原有单条餐厅结果结构。旧的 `data/videos.json`、字幕 JSON 和餐厅结果继续兼容。
+## 通过 Codex 增量更新
+
+在已同步的工作区使用 `$update-suipo-reviews`，按 [项目 Skill](.agents/skills/update-suipo-reviews/SKILL.md) 运行。浏览器核对结果写入 videos.json、review_overrides.json 和 video_reviews.json。暂时无法评价的新店设为 pending。Codex 阅读本地字幕并返回结构化数据，消耗 Codex 用量，无需项目 API key。脚本本身不会启动子代理。
+
+```bash
+python review_batch.py list
+python review_batch.py prepare --edge
+python review_batch.py export --file .cache/input.json
+# 由 Codex 按 Skill 生成 .cache/results.json，仅包含审核通过的条目
+python review_batch.py import --file .cache/results.json
+python generate_readme_table.py
+python generate_map.py
+```
+
+- 默认只选尚未分析、历史空字幕或 pending 的视频。未取得字幕时会保留原结果。可用重复的 `--bvid` 限定准备和导出范围。导入时重新校验输入摘要和待处理状态。导出不完整时返回非零，文件中仍包含可用条目。
+- `--edge` 通过 yt-dlp 读取 Edge 登录态，无需另存 Cookie。首选字幕无效时尝试其他中文轨道。缺时间戳、单段空档超过 60 秒、末尾不足时长 90% 的视频暂缓导出，待人工检查。这些阈值仅用于筛查。
+- 单店沿用旧结构。多店按 `reviews` 数组中每家店的 `start_seconds` 展示跳转链接。勺数 `spoons` 只记录作者明确给出的值。旧版未评分探店可用 `--multi` 单独选取。多分 P 跨段跳转暂不支持。
+- API 备用入口为 `python analyze_reviews.py --pending-only`。普通 API 分析默认保留 Codex 导入记录，显式 `--force` 可重算单店。多店数组始终跳过。人工修正可单独使用下方离线命令应用。
 
 ## 安装
 
@@ -69,7 +86,7 @@ export OPENAI_MODEL=gpt-6-luna
 python analyze_reviews.py --limit 2
 ```
 
-默认选择 `gpt-6-luna`，用于字幕分类和餐厅信息抽取，使用 JSON 输出、`reasoning_effort=none` 和 1600 token 输出上限以控制成本（为避免截断保留充足余量，按实际用量计费）。按 2026-10-31 [官方价格](https://developers.openai.com/api/docs/models/gpt-6-luna)，标准输入 $0.10 / 百万 token、输出 $0.50 / 百万 token。例如每条 5,000 输入 + 300 输出 token，100 条约 $0.065（估算，不含重试；实际由用量决定）。已完成全量分析及剩余 10 条摘述复测；目前没有待处理摘述，仍有 4 条缺字幕记录。生成成功不代表已经逐条核实内容准确。`OPENAI_MODEL` 可覆盖模型名；其他模型不自动附加 Luna 的推理参数。
+默认选择 `gpt-6-luna`，用于字幕分类和餐厅信息抽取，使用 JSON 输出、`reasoning_effort=none` 和 1600 token 输出上限以控制成本（为避免截断保留充足余量，按实际用量计费）。按 2026-10-31 [官方价格](https://developers.openai.com/api/docs/models/gpt-6-luna)，标准输入 $0.10 / 百万 token、输出 $0.50 / 百万 token。例如每条 5,000 输入 + 300 输出 token，100 条约 $0.065（估算，不含重试；实际由用量决定）。生成成功不代表已经逐条核实内容准确。`OPENAI_MODEL` 可覆盖模型名；其他模型不自动附加 Luna 的推理参数。
 
 官方入口固定为 `https://api.openai.com/v1`，不读取 `OPENAI_BASE_URL`。只设置 `OPENAI_API_KEY` 也会自动选择官方 API；若两套凭据同时存在，默认优先 OpenAI，可用 `LLM_PROVIDER` 明确指定。未设置官方 key 而已有 Azure 配置时继续使用 Azure。更换 provider / 模型会使缓存失效并重新分析，轮换 API key 不会。
 

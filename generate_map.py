@@ -3,6 +3,7 @@
 
 import json
 from collections import Counter
+from generate_readme_table import iter_visits
 from pathlib import Path
 from urllib.request import urlopen
 from urllib.parse import quote
@@ -119,7 +120,7 @@ def load_city_counts() -> Counter:
         return Counter()
     reviews = json.loads(REVIEWS_PATH.read_text(encoding="utf-8"))
     cities = []
-    for review in reviews.values():
+    for _, review, _ in iter_visits(reviews):
         if review.get("is_food_review") and review.get("city"):
             cities.append(review["city"])
     return Counter(cities)

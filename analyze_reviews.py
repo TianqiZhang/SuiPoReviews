@@ -95,6 +95,14 @@ def apply_manual_override(review, override):
     if fields.get("is_food_review") is False:
         return {"is_food_review": False}
     result = dict(review)
+    if review.get("reviews"):
+        # Video-level corrections refer to the previously confirmed primary visit.
+        visits = [dict(v) for v in review["reviews"]]
+        key = review.get("restaurant_name") or fields.get("restaurant_name")
+        matches = [v for v in visits if key and v.get("restaurant_name") == key]
+        if len(matches) == 1:
+            matches[0].update(fields)
+        result["reviews"] = visits
     if fields.get("is_food_review") is True and not result.get("is_food_review"):
         result = {"is_food_review": True, "restaurant_name": None, "city": None,
                   "rating": None, "quote": None, "source_quote": None,
@@ -353,8 +361,13 @@ def create_client():
                        azure_endpoint=endpoint, api_key=key)
 
 
+def needs_analysis(review):
+    return (not review or review.get("summary_status") == "pending"
+            or bool(review.get("reason") or review.get("error")))
+
+
 def main(argv=None, client=None):
-    args = parse_args(argv, description=__doc__)
+    args = parse_args(argv, description=__doc__, analysis=True)
     try:
         provider()
     except ConfigurationError as exc:
@@ -384,6 +397,13 @@ def main(argv=None, client=None):
     updated = attempted = failed = partial = 0
     for bvid, item in videos.items():
         if args.bvid and bvid not in args.bvid:
+            continue
+        existing = results.get(bvid, {})
+        if existing.get("reviews"):
+            continue  # The legacy API schema cannot represent individual visits.
+        if existing.get("analysis_source") == "codex" and not args.force:
+            continue
+        if args.pending_only and not needs_analysis(existing):
             continue
         if args.limit is not None and attempted >= args.limit:
             break

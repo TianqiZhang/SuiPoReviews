@@ -109,7 +109,7 @@ def discard_repaired_references(record, root, data_dir):
                                   if valid or str(track.get("cid")) not in repaired_cids]
 
 
-def pick_subtitle(info):
+def subtitle_candidates(info):
     tracks = []
     for source in ("subtitles", "automatic_captions"):
         for lang, formats in (info.get(source) or {}).items():
@@ -120,7 +120,11 @@ def pick_subtitle(info):
             for track in formats:
                 if track.get("ext") in ("json", "srt"):
                     tracks.append(((ai, rank, lang, track.get("ext") != "json"), lang, track))
-    return min(tracks, key=lambda item: item[0])[1:] if tracks else None
+    return [item[1:] for item in sorted(tracks, key=lambda item: item[0])]
+
+
+def pick_subtitle(info):
+    return next(iter(subtitle_candidates(info)), None)
 
 
 def subtitle_payload(track, ydl):
@@ -218,13 +222,21 @@ def acquire(bvid, ydl, index, root, data_dir):
                    and valid_subtitle(s, root, data_dir) for s in record["subtitle_records"]):
                 statuses[str(cid)] = "complete"
                 continue
-            chosen = pick_subtitle(entry)
+            chosen = subtitle_candidates(entry)
             if not chosen:
                 statuses[str(cid)] = "login_required" if getattr(logger, "login_required", False) else "subtitle_unavailable"
                 continue
-            lang, track = chosen
-            try:
-                payload = subtitle_payload(track, ydl)
+            for lang, track in chosen:
+                try:
+                    payload = subtitle_payload(track, ydl)
+                except ValueError:
+                    statuses[str(cid)] = "subtitle_empty_or_invalid"
+                    continue
+                except Exception as exc:
+                    if any(code in str(exc).lower() for code in ("403", "412", "429", "forbidden", "rate limit")):
+                        raise
+                    statuses[str(cid)] = "subtitle_failed"
+                    continue
                 relative = Path("subs") / bvid / str(cid) / (re.sub(r"[^A-Za-z0-9_-]", "_", lang) + ".json")
                 save_index(data_dir / relative, payload)
                 record["subtitle_records"] = [s for s in record["subtitle_records"]
@@ -232,10 +244,7 @@ def acquire(bvid, ydl, index, root, data_dir):
                 record["subtitle_records"].append({"cid": cid, "lan": lang,
                     "subtitle_url": "", "file": relative.as_posix()})
                 statuses[str(cid)] = "complete"
-            except ValueError:
-                statuses[str(cid)] = "subtitle_empty_or_invalid"
-            except Exception:
-                statuses[str(cid)] = "subtitle_failed"
+                break
         record["subtitle_status"] = statuses
         discard_repaired_references(record, root, data_dir)
         record["subs_done"] = complete(record, root, data_dir)
@@ -268,7 +277,9 @@ def main(argv=None, ydl_factory=None):
     parser.add_argument("--limit", type=int, help="Maximum number of videos, not parts")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
-    parser.add_argument("--cookie-file", type=Path, help="Optional local Netscape cookie file; never committed")
+    auth = parser.add_mutually_exclusive_group()
+    auth.add_argument("--cookies-from-browser", choices=["edge"], help="Read Edge cookies in memory via yt-dlp")
+    auth.add_argument("--cookie-file", type=Path, help="Optional local Netscape cookie file; never committed")
     args = parser.parse_args(argv)
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
@@ -291,6 +302,8 @@ def main(argv=None, ydl_factory=None):
                    "ignore_no_formats_error": True, "cachedir": False, "logger": ExtractionLog(),
                    "socket_timeout": 20, "retries": 1, "extractor_retries": 1,
                    "sleep_interval_requests": 1.2}
+        if args.cookies_from_browser:
+            options["cookiesfrombrowser"] = (args.cookies_from_browser,)
         if args.cookie_file:
             cookie_path = args.cookie_file.expanduser().resolve()
             if not cookie_path.is_file():

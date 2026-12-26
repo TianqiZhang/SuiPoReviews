@@ -16956,43 +16956,69 @@
   },
   "BV1ZyyQzgE6S": {
     "bvid": "BV1ZyyQzgE6S",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 43867767400,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1ZyyQzgE6S/43867767400/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "特厨探店|一碗十块吃出河南人的浪漫？",
     "desc": "",
     "pubdate": 1795491000,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 1495405,
+      "like": 113718,
+      "reply": 4787
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 43867767400,
         "page": 1,
         "part": "特厨探店|一碗十块吃出河南人的浪漫？",
-        "duration": 206
+        "duration": 205.868
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "43867767400": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1ERWq6eEG7": {
     "bvid": "BV1ERWq6eEG7",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 43579084240,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1ERWq6eEG7/43579084240/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "特厨探店|南昌居民区本地人吃的餐厅是啥样的？！",
     "desc": "",
     "pubdate": 1794627000,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 1498871,
+      "like": 110285,
+      "reply": 2653
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 43579084240,
         "page": 1,
         "part": "特厨探店|南昌居民区本地人吃的餐厅是啥样的？！",
-        "duration": 186
+        "duration": 185.767
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "43579084240": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1LxW863EaB": {
     "bvid": "BV1LxW863EaB",
@@ -17002,116 +17028,187 @@
     "desc": "",
     "pubdate": 1794281400,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 2680512,
+      "like": 188208,
+      "reply": 7215
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 43465968177,
         "page": 1,
         "part": "特厨探店|探店这么多年，没想到还是会震惊！",
-        "duration": 164
+        "duration": 163.747
       }
     ],
-    "subtitle_status": {},
+    "subtitle_status": {
+      "43465968177": "subtitle_unavailable"
+    },
     "acquisition_status": "incomplete"
   },
   "BV1Ncxb6xExU": {
     "bvid": "BV1Ncxb6xExU",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 43243471034,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1Ncxb6xExU/43243471034/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "特厨探店|长沙人气吃虾店？！口味竟然做成这样？！",
     "desc": "",
     "pubdate": 1793590200,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 3014136,
+      "like": 221469,
+      "reply": 12682
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 43243471034,
         "page": 1,
         "part": "特厨探店|长沙人气吃虾店？！口味竟然做成这样？！",
-        "duration": 211
+        "duration": 210.233
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "43243471034": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1VH18zzEJ9": {
     "bvid": "BV1VH18zzEJ9",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 43978460163,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1VH18zzEJ9/43978460163/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "隋坡探店|好吃的湘菜是啥样？",
     "desc": "",
     "pubdate": 1795836600,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 1596147,
+      "like": 100760,
+      "reply": 3185
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 43978460163,
         "page": 1,
         "part": "隋坡探店|好吃的湘菜是啥样？",
-        "duration": 177
+        "duration": 176.309
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "43978460163": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1bf1vzUEZf": {
     "bvid": "BV1bf1vzUEZf",
-    "subtitle_records": [],
-    "subs_done": false,
-    "title": "特厨探店|这是天津第一饼？？",
-    "desc": "",
-    "pubdate": 1796211000,
-    "aid": null,
-    "stat": {},
-    "pages": [
+    "subtitle_records": [
       {
-        "cid": null,
-        "page": 1,
-        "part": "特厨探店|这是天津第一饼？？",
-        "duration": 271
+        "cid": 44084301672,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1bf1vzUEZf/44084301672/ai-zh.json"
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subs_done": true,
+    "title": "特厨探店|这是天津第一饼？？",
+    "desc": "",
+    "pubdate": 1796268600,
+    "aid": null,
+    "stat": {
+      "view": 2332220,
+      "like": 174140,
+      "reply": 5593
+    },
+    "pages": [
+      {
+        "cid": 44084301672,
+        "page": 1,
+        "part": "特厨探店|这是天津第一饼？？",
+        "duration": 270.934
+      }
+    ],
+    "subtitle_status": {
+      "44084301672": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1gpCfzyEzN": {
     "bvid": "BV1gpCfzyEzN",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 44375607923,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1gpCfzyEzN/44375607923/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "特厨探店|标准，好吃，好看的天津菜！",
     "desc": "",
     "pubdate": 1797046200,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 1979107,
+      "like": 171426,
+      "reply": 5057
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 44375607923,
         "page": 1,
         "part": "特厨探店|标准，好吃，好看的天津菜！",
-        "duration": 271
+        "duration": 270.434
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "44375607923": "complete"
+    },
+    "acquisition_status": "complete"
   },
   "BV1XGmmzxEFX": {
     "bvid": "BV1XGmmzxEFX",
-    "subtitle_records": [],
-    "subs_done": false,
+    "subtitle_records": [
+      {
+        "cid": 44490883245,
+        "lan": "ai-zh",
+        "subtitle_url": "",
+        "file": "subs/BV1XGmmzxEFX/44490883245/ai-zh.json"
+      }
+    ],
+    "subs_done": true,
     "title": "特厨探店|吃着特别踏实的饭是啥样？！",
     "desc": "",
     "pubdate": 1797478200,
     "aid": null,
-    "stat": {},
+    "stat": {
+      "view": 1623527,
+      "like": 127836,
+      "reply": 3065
+    },
     "pages": [
       {
-        "cid": null,
+        "cid": 44490883245,
         "page": 1,
         "part": "特厨探店|吃着特别踏实的饭是啥样？！",
-        "duration": 197
+        "duration": 196.928
       }
     ],
-    "subtitle_status": {},
-    "acquisition_status": "incomplete"
+    "subtitle_status": {
+      "44490883245": "complete"
+    },
+    "acquisition_status": "complete"
   }
 }
